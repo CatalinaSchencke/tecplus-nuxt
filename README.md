@@ -66,8 +66,8 @@ pnpm --version
 ### 1. Clonar el Repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/desarrollototal-landing.git
-cd desarrollototal-landing
+git clone https://github.com/CatalinaSchencke/tecplus-nuxt
+cd tecplus-nuxt
 ```
 
 ### 2. Instalar Dependencias
@@ -125,6 +125,10 @@ npm run lint:fix
 ```
 
 ## 🌐 Deployment en Vercel
+
+Este código lo puedes ver funcionando en  https://tecplus-nuxt.vercel.app/
+
+### ¿Cómo deploy el repositorio en Vercel?
 
 ### Opción 1: Deployment Automático (Recomendado)
 
