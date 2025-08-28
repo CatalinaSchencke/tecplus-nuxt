@@ -19,7 +19,7 @@ Una landing page moderna y completamente funcional construida con **Nuxt 4**, **
 
 ## 🖥️ Demo en Vivo
 
-Puedes ver la aplicación funcionando en: [DesarrolloTotal en Vercel](https://tu-proyecto.vercel.app)
+Puedes ver la aplicación funcionando en: [DesarrolloTotal en Vercel](https://tecplus-nuxt.vercel.app/)
 
 ## 🛠️ Tecnologías Utilizadas
 
